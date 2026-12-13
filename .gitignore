@@ -1,0 +1,16 @@
+# Terraform (commit .terraform.lock.hcl, ignore everything else generated)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+*.tfvars
+
+# Keys
+*.pem
+*.key
+*.pub
+id_rsa*
+id_ed25519*
+iac-lab*
